@@ -1,6 +1,4 @@
-"""Runnable reference implementation for Strongly Consistent Global Database.
-Stdlib-only simulation; replace local state with durable distributed services in production.
-"""
+
 from __future__ import annotations
 from dataclasses import dataclass, field
 from collections import defaultdict, deque, OrderedDict
@@ -20,7 +18,7 @@ class Record:
     version: int = 0
 
 class GlobalDatabase:
-    """Small deterministic core: commit transactions with a global sequence."""
+  
     def __init__(self, capacity=100, ttl=60):
         self.capacity = capacity
         self.ttl = ttl
