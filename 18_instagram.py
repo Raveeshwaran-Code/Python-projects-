@@ -1,6 +1,3 @@
-"""Runnable reference implementation for Instagram.
-Stdlib-only simulation; replace local state with durable distributed services in production.
-"""
 from __future__ import annotations
 from dataclasses import dataclass, field
 from collections import defaultdict, deque, OrderedDict
