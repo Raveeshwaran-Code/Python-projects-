@@ -1,6 +1,3 @@
-"""Runnable reference implementation for Geo-distributed Low-Latency System.
-Stdlib-only simulation; replace local state with durable distributed services in production.
-"""
 from __future__ import annotations
 from dataclasses import dataclass, field
 from collections import defaultdict, deque, OrderedDict
@@ -20,7 +17,7 @@ class Record:
     version: int = 0
 
 class GeoService:
-    """Small deterministic core: route users to the nearest healthy region."""
+   
     def __init__(self, capacity=100, ttl=60):
         self.capacity = capacity
         self.ttl = ttl
