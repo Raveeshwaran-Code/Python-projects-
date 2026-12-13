@@ -3,9 +3,7 @@ from tkinter import messagebox
 import chess
 import random
 
-# ==============================================================================
-# 1. GAME SETTINGS & VALUES
-# ==============================================================================
+
 PIECE_VALUES = {
     chess.PAWN: 100, 
     chess.KNIGHT: 320, 
@@ -20,9 +18,7 @@ PIECE_UNICODE = {
     'r': 'â™œ', 'n': 'â™ž', 'b': 'â™', 'q': 'â™›', 'k': 'â™š', 'p': 'â™Ÿ'  
 }
 
-# ==============================================================================
-# 2. AI BRAIN & CALCULATIONS
-# ==============================================================================
+
 def evaluate_board(board):
     if board.is_checkmate():
         return -99999 if board.turn == chess.WHITE else 99999
@@ -91,9 +87,7 @@ def minimax_advanced(board, depth, alpha, beta, maximizing_player, use_ordering=
             if beta <= alpha: break 
         return min_eval, best_move
 
-# ==============================================================================
-# 3. VISUAL GRAPHICS INTERFACE (GUI)
-# ==============================================================================
+
 class ChessGUI:
     def __init__(self, root, depth, use_ordering, level_name):
         self.root = root
@@ -204,9 +198,7 @@ class ChessGUI:
             return True
         return False
 
-# ==============================================================================
-# 4. ENTRY DIFFICULTY SELECTION WINDOW
-# ==============================================================================
+
 class DifficultyMenu:
     def __init__(self, menu_root):
         self.menu_root = menu_root
